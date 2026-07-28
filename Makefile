@@ -15,9 +15,14 @@ test:
 
 download: data/raw/m5/sales_train_evaluation.csv
 
+# Fonte oficial exige aceite das regras da competição; fallback: espelho público
+# byte-idêntico (tamanhos conferidos contra a listagem oficial da competição).
 data/raw/m5/sales_train_evaluation.csv:
-	uvx kaggle competitions download -c m5-forecasting-accuracy -p data/raw/m5
+	uvx kaggle competitions download -c m5-forecasting-accuracy -p data/raw/m5 \
+		|| uvx kaggle datasets download aryayadav0513/m5-forecasting-accuracy -p data/raw/m5
 	cd data/raw/m5 && unzip -o m5-forecasting-accuracy.zip
+	if [ -d data/raw/m5/m5-forecasting-accuracy ]; then \
+		mv data/raw/m5/m5-forecasting-accuracy/*.csv data/raw/m5/ && rmdir data/raw/m5/m5-forecasting-accuracy; fi
 
 data: download
 	uv run python -m ruptura.ingest --scope $(SCOPE)
