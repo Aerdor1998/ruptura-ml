@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
+# Env / secrets
+.env
+
+# Data & model artifacts stay out of git (see docs/adr/0004)
+data/
+mlruns/
+mlartifacts/
+*.duckdb

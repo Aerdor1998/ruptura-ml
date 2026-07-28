@@ -1,0 +1,3 @@
+# Base config. scope: CA (dev subset, ~12.2k series) | full (~30,490 series)
+scope: CA
+seed: 42
