@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "Predictive stockout analysis on the M5 dataset: demand forecasting + multi-cause risk classification"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "duckdb>=1.5.5",
+    "polars>=1.43.1",
+]
 
 [dependency-groups]
 dev = [

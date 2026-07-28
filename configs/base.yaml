@@ -1,3 +1,3 @@
-# Base config. scope: CA (dev subset, ~12.2k series) | full (~30,490 series)
-scope: CA
+# Base config. scope: sample (CA_1 x FOODS_3, ~823 series) | CA (~12.2k) | full (~30,490)
+scope: sample
 seed: 42

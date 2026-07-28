@@ -23,4 +23,4 @@ Dados e artefatos de modelo ficam **fora do git** (`data/`, `mlruns/`); o repo c
 
 ## Status
 
-**F0 — bootstrap.** Roadmap: ingestão M5 → simulação de inventário → camada 1 (demanda) → camada 2 (risco multi-causa) → serving (API + dashboard + relatório batch) → MLOps (MLflow, drift) → retraining semanal.
+**F1 — ingestão M5.** Escopos de dados: `sample` (CA_1 × FOODS_3, ~823 séries) · `CA` (~12,2k) · `full` (~30.490). Roadmap: simulação de inventário → camada 1 (demanda) → camada 2 (risco multi-causa) → serving (API + dashboard + relatório batch) → MLOps (MLflow, drift) → retraining semanal.
